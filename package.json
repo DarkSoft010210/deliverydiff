@@ -1,0 +1,31 @@
+{
+  "name": "deliverydiff",
+  "version": "1.0.0",
+  "description": "Compare two JSON webhook deliveries and distinguish a retry from an ID conflict.",
+  "type": "module",
+  "private": true,
+  "exports": {
+    ".": {
+      "types": "./docs/deliverydiff.d.mts",
+      "default": "./docs/deliverydiff.mjs"
+    }
+  },
+  "files": [
+    "docs/deliverydiff.mjs",
+    "docs/deliverydiff.d.mts"
+  ],
+  "scripts": {
+    "test": "node --test"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/DarkSoft010210/deliverydiff.git"
+  },
+  "homepage": "https://darksoft010210.github.io/deliverydiff/",
+  "keywords": [
+    "webhook",
+    "idempotency",
+    "json-pointer",
+    "diff"
+  ]
+}

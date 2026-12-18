@@ -1,0 +1,30 @@
+name: Unexpected comparison result
+description: Share a small example with made-up event IDs and values.
+title: "[Comparison] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        This issue is public. Do not paste customer records, access tokens, request headers or real notifications.
+        Обращение увидят все. Используйте вымышленные события без контактов и ключей доступа.
+  - type: input
+    id: version
+    attributes:
+      label: Version and environment
+      placeholder: "1.0.0, Node.js 22 or browser and version"
+    validations:
+      required: true
+  - type: textarea
+    id: example
+    attributes:
+      label: Minimal synthetic example
+      description: Include the two objects and comparison options. Replace private field names as well as values.
+      render: js
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: Expected and actual results
+    validations:
+      required: true

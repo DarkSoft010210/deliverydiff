@@ -1,6 +1,6 @@
 # DeliveryDiff
 
-[Попробовать в браузере](https://darksoft010210.github.io/deliverydiff/) · [English playground](https://darksoft010210.github.io/deliverydiff/?lang=en) · [API](#api) · [Модуль](docs/deliverydiff.mjs) · [Типы](docs/deliverydiff.d.mts)
+[Попробовать в браузере](https://darksoft010210.github.io/deliverydiff/) · [English playground](https://darksoft010210.github.io/deliverydiff/?lang=en) · [API](#api) · [Модуль](docs/deliverydiff.mjs) · [Типы](docs/deliverydiff.d.mts) · [MIT](LICENSE)
 
 Магазин дважды прислал событие `evt_8042`. В первый раз сумма была 2 490 ₽, во второй — 2 790 ₽. Если отбросить повтор по номеру, изменение пройдёт незамеченным. Если создать вторую сделку, в CRM появится дубль.
 
@@ -68,3 +68,7 @@ This library helps inspect retries. The receiving application still needs to aut
 With Node.js 22, run `node --test` from the repository root. No package install is required. To run the playground, serve the `docs` directory locally, for example with `python -m http.server 8080 --bind 127.0.0.1 --directory docs`. Open [localhost](http://127.0.0.1:8080/).
 
 [Report a bug](https://github.com/DarkSoft010210/deliverydiff/issues/new?template=bug.yml) with a minimal synthetic example. Remove credentials, customer details and real webhook bodies first.
+
+## License
+
+DeliveryDiff is available under the [MIT License](LICENSE). Keep the copyright and permission notice when sharing copies or substantial portions of the software. Both standalone module files include the full notice.

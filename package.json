@@ -1,6 +1,7 @@
 {
   "name": "deliverydiff",
-  "version": "1.0.0",
+  "version": "1.0.1",
+  "license": "MIT",
   "description": "Compare two JSON webhook deliveries and distinguish a retry from an ID conflict.",
   "type": "module",
   "private": true,

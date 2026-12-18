@@ -36,6 +36,20 @@ test('translated controls and errors are present in both languages', async () =>
   }
 })
 
+test('downloadable files include the complete MIT notice and the playground shows the package version', async () => {
+  const read = name => readFile(new URL('../' + name, import.meta.url), 'utf8')
+  const pkg = JSON.parse(await read('package.json'))
+  assert.equal(pkg.license, 'MIT')
+  const notice = (await read('LICENSE')).trim()
+  assert.ok(notice.startsWith('MIT License\n\nCopyright'))
+  for (const file of Object.values(pkg.exports['.'])) {
+    assert.ok((await read(file)).includes(notice), file)
+  }
+  const page = await read('docs/index.html')
+  assert.ok(page.includes('DeliveryDiff ' + pkg.version))
+  assert.ok(page.includes('https://github.com/DarkSoft010210/deliverydiff/blob/main/LICENSE'))
+})
+
 test('field changes are symmetric across randomized orders including escaped names', () => {
   let seed = 629
   function random() {
